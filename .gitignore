@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Debug output
+debug/
+
+# Large image folders (calibration screenshots)
+Diary-pages/
+
+# Large design files
+*.pdf
+Screenshot *.png
+
+# Temp files
+*.tmp
+/tmp/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Gemini
+.gemini/

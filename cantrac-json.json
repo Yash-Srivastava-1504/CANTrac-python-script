@@ -1,0 +1,1255 @@
+{
+  "document_title": "CANTrac-Breast: New Patient Tracker",
+  "document_title_hindi": "कैंट्रैक-ब्रेस्ट : नए मरीजों का ट्रैकर",
+  "code": "CANTrac-A001",
+  "pages": [
+    {
+      "page_no": "02",
+      "main_heading": "Investigations Summary 1",
+      "main_heading_hindi": "जाँच सारांश 1",
+      "page_type": "summary_checklist",
+      "fields": [
+        {
+          "field_name": "Mammogram",
+          "field_name_hindi": "मैमोग्राम",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "USG Breast(s)",
+          "field_name_hindi": "स्तन का अल्ट्रासाउंड",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Biopsy Breast Lump",
+          "field_name_hindi": "स्तन गांठ की बायोप्सी",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "FNAC Axillary Node",
+          "field_name_hindi": "एफएनएसी अक्षीय नोड",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "PET CT Scan",
+          "field_name_hindi": "पीईटी सीटी स्कैन",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "MRI Breasts",
+          "field_name_hindi": "एमआरआई स्तन",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Genetic Testing",
+          "field_name_hindi": "आनुवंशिक परीक्षण",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "03",
+      "main_heading": "Investigations Summary 2",
+      "main_heading_hindi": "जाँच सारांश 2",
+      "page_type": "summary_checklist",
+      "fields": [
+        {
+          "field_name": "MUGA Scan",
+          "field_name_hindi": "म्यूगा स्कैन",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Echocardiography",
+          "field_name_hindi": "इकोकार्डियोग्राफी",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Bone Dexa Scan",
+          "field_name_hindi": "अस्थि डेक्सा स्कैन",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Other Tests",
+          "field_name_hindi": "अन्य जांच",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Chest Xray",
+          "field_name_hindi": "छाती का एक्स-रे",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "ECG",
+          "field_name_hindi": "ईसीजी",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Blood Tests",
+          "field_name_hindi": "खून की जांच",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "04",
+      "main_heading": "Mammogram Schedule",
+      "main_heading_hindi": "मैमोग्राम सारणी",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "First Appointment",
+          "section_name_hindi": "प्रथम अपॉइंटमेंट",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Second Attempt (If First Missed/Cancelled)",
+          "section_name_hindi": "द्वितीय प्रयास (यदि प्रथम प्रयास छूट गया/रद्द हुआ हो)",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "05",
+      "main_heading": "Mammogram Done & Report Collected",
+      "main_heading_hindi": "मैमोग्राम किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "Mammogram Done",
+          "field_name_hindi": "मैमोग्राम किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Mammogram Report Collected",
+          "field_name_hindi": "मैमोग्राम रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "Mammogram report"
+    },
+    {
+      "page_no": "06",
+      "main_heading": "USG Breast Schedule",
+      "main_heading_hindi": "यूएसजी ब्रेस्ट सारणी",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "First Appointment",
+          "section_name_hindi": "प्रथम अपॉइंटमेंट",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Second Attempt (If First Missed/Cancelled)",
+          "section_name_hindi": "द्वितीय प्रयास (यदि प्रथम प्रयास छूट गया/रद्द हुआ हो)",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "07",
+      "main_heading": "USG Breast Done & Report Collected",
+      "main_heading_hindi": "यूएसजी ब्रेस्ट किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "USG Breast(s) Done",
+          "field_name_hindi": "यूएसजी ब्रेस्ट किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "USG Breast(s) Report Collected",
+          "field_name_hindi": "यूएसजी ब्रेस्ट रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "USG Breast(s) report"
+    },
+    {
+      "page_no": "08",
+      "main_heading": "Biopsy Breast Lump Schedule",
+      "main_heading_hindi": "स्तन में गांठ की बायोप्सी सारणी",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "First Appointment",
+          "section_name_hindi": "प्रथम अपॉइंटमेंट",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Second Attempt (If First Missed/Cancelled)",
+          "section_name_hindi": "द्वितीय प्रयास (यदि प्रथम प्रयास छूट गया/रद्द हुआ हो)",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "09",
+      "main_heading": "Biopsy Done & Report Collected",
+      "main_heading_hindi": "बायोप्सी किया गया और रिपोर्ट ली गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "Biopsy Of Left Breast Lump Done",
+          "field_name_hindi": "बाएं स्तन गांठ की बायोप्सी किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Biopsy Of Right Breast Lump Done",
+          "field_name_hindi": "दाहिने स्तन गांठ की बायोप्सी किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Biopsy Report Collected (Of Breast Lump)",
+          "field_name_hindi": "स्तन गांठ की बायोप्सी रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "Breast Biopsy Report"
+    },
+    {
+      "page_no": "10",
+      "main_heading": "FNAC Axillary Node Schedule",
+      "main_heading_hindi": "एफएनएसी अक्षीय नोड सारणी",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "First Appointment",
+          "section_name_hindi": "प्रथम अपॉइंटमेंट",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Second Attempt (If First Missed/Cancelled)",
+          "section_name_hindi": "द्वितीय प्रयास (यदि प्रथम प्रयास छूट गया/रद्द हुआ हो)",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "11",
+      "main_heading": "FNAC Done & Report Collected",
+      "main_heading_hindi": "एफएनएसी किया गया और रिपोर्ट ली गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "FNAC Of Right Axillary Node Done",
+          "field_name_hindi": "दाहिनी बगल की ग्रंथि का एफएनएसी किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "FNAC Of Left Axillary Node Done",
+          "field_name_hindi": "बाएं बगल की ग्रंथि का एफएनएसी किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "FNAC Report Collected (Axillary Node)",
+          "field_name_hindi": "एफएनएसी अक्षीय नोड रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "FNAC Axillary Node Report"
+    },
+    {
+      "page_no": "12",
+      "main_heading": "PET CT Scan Schedule",
+      "main_heading_hindi": "पीईटी सीटी स्कैन सारणी",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "First Appointment",
+          "section_name_hindi": "प्रथम अपॉइंटमेंट",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Second Attempt (If First Missed/Cancelled)",
+          "section_name_hindi": "द्वितीय प्रयास (यदि प्रथम प्रयास छूट गया/रद्द हुआ हो)",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "13",
+      "main_heading": "PET CT Scan Done & Report Collected",
+      "main_heading_hindi": "पीईटी सीटी स्कैन किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "PET CT Scan Done",
+          "field_name_hindi": "पीईटी सीटी स्कैन किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "PET CT Scan Report Collected",
+          "field_name_hindi": "पीईटी सीटी स्कैन रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "PET CT Scan Report"
+    },
+    {
+      "page_no": "14",
+      "main_heading": "MRI Breasts Schedule",
+      "main_heading_hindi": "एमआरआई स्तन सारणी",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "First Appointment",
+          "section_name_hindi": "प्रथम अपॉइंटमेंट",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Second Attempt (If First Missed/Cancelled)",
+          "section_name_hindi": "द्वितीय प्रयास (यदि प्रथम प्रयास छूट गया/रद्द हुआ हो)",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "15",
+      "main_heading": "MRI Breasts Done & Report Collected",
+      "main_heading_hindi": "एमआरआई स्तन किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "MRI Breasts Done",
+          "field_name_hindi": "एमआरआई स्तन किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "MRI Breasts Report Collected",
+          "field_name_hindi": "एमआरआई स्तन रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "MRI Breasts Report"
+    },
+    {
+      "page_no": "16",
+      "main_heading": "Genetic Testing Schedule",
+      "main_heading_hindi": "आनुवंशिक परीक्षण सारणी",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "First Appointment",
+          "section_name_hindi": "प्रथम अपॉइंटमेंट",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Second Attempt (If First Missed/Cancelled)",
+          "section_name_hindi": "द्वितीय प्रयास (यदि प्रथम प्रयास छूट गया/रद्द हुआ हो)",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "17",
+      "main_heading": "Genetic Testing Done & Report Collected",
+      "main_heading_hindi": "आनुवंशिक परीक्षण किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "Genetic Testing Done",
+          "field_name_hindi": "आनुवंशिक परीक्षण किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Genetic Testing Report Collected",
+          "field_name_hindi": "आनुवंशिक परीक्षण रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "Genetic Testing Report"
+    },
+    {
+      "page_no": "18",
+      "main_heading": "MUGA Scan Schedule",
+      "main_heading_hindi": "म्यूगा स्कैन सारणी",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "First Appointment",
+          "section_name_hindi": "प्रथम अपॉइंटमेंट",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Second Attempt (If First Missed/Cancelled)",
+          "section_name_hindi": "द्वितीय प्रयास (यदि प्रथम प्रयास छूट गया/रद्द हुआ हो)",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "19",
+      "main_heading": "MUGA Scan Done & Report Collected",
+      "main_heading_hindi": "म्यूगा स्कैन किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "MUGA Scan Done",
+          "field_name_hindi": "म्यूगा स्कैन किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "MUGA Scan Report Collected",
+          "field_name_hindi": "म्यूगा स्कैन रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "MUGA Scan Report"
+    },
+    {
+      "page_no": "20",
+      "main_heading": "Echocardiography Schedule",
+      "main_heading_hindi": "इकोकार्डियोग्राफी सारणी",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "First Appointment",
+          "section_name_hindi": "प्रथम अपॉइंटमेंट",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Second Attempt (If First Missed/Cancelled)",
+          "section_name_hindi": "द्वितीय प्रयास (यदि प्रथम प्रयास छूट गया/रद्द हुआ हो)",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "21",
+      "main_heading": "Echocardiography Done & Report Collected",
+      "main_heading_hindi": "इकोकार्डियोग्राफी किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "Echocardiography Done",
+          "field_name_hindi": "इकोकार्डियोग्राफी किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Echocardiography Report Collected",
+          "field_name_hindi": "इकोकार्डियोग्राफी रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "Echocardiography Report"
+    },
+    {
+      "page_no": "22",
+      "main_heading": "Bone Dexa Scan Done & Report Collected",
+      "main_heading_hindi": "अस्थि डेक्सा स्कैन किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "Bone Dexa Scan Done",
+          "field_name_hindi": "अस्थि डेक्सा स्कैन किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Bone Dexa Scan Report Collected",
+          "field_name_hindi": "अस्थि डेक्सा स्कैन रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "Bone Dexa Scan Report"
+    },
+    {
+      "page_no": "23",
+      "main_heading": "ECG Done & Report Collected",
+      "main_heading_hindi": "ईसीजी किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "ECG Done",
+          "field_name_hindi": "ईसीजी किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "ECG Report Collected",
+          "field_name_hindi": "ईसीजी रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "ECG Report"
+    },
+    {
+      "page_no": "24",
+      "main_heading": "Chest Xray Done & Report Collected",
+      "main_heading_hindi": "छाती का एक्स-रे किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "Chest Xray PA View Done",
+          "field_name_hindi": "छाती का एक्स-रे पीए व्यू किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Chest Xray Report Collected",
+          "field_name_hindi": "छाती का एक्स-रे रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "Chest Xray Report"
+    },
+    {
+      "page_no": "25",
+      "main_heading": "Blood Tests Done & Report Collected",
+      "main_heading_hindi": "खून की जांच किया गया और रिपोर्ट प्राप्त की गई",
+      "page_type": "done_and_report",
+      "fields": [
+        {
+          "field_name": "Blood Tests Done",
+          "field_name_hindi": "खून की जांच किया गया",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Blood Tests Report Collected",
+          "field_name_hindi": "खून की जांच रिपोर्ट प्राप्त की गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing A Major Problem With This Test",
+          "field_name_hindi": "मुझे इस टेस्ट में एक बड़ी समस्या आ रही है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Facing a Major Problem Getting This Report",
+          "field_name_hindi": "इस रिपोर्ट को प्राप्त करने में बड़ी समस्या का सामना करना पड़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "report_placeholder": "Blood Tests Report"
+    },
+    {
+      "page_no": "26",
+      "main_heading": "Treatment Planned In Breast DMG/MDT",
+      "main_heading_hindi": "आपका ट्रीटमेंट ब्रेस्ट DMG/MDT में प्लान किया जा रहा है",
+      "page_type": "treatment_plan",
+      "filled_by": "Doctor",
+      "fields": [
+        {
+          "field_name": "Planned For Chemotherapy (NACT)",
+          "field_name_hindi": "कीमोथेरेपी के लिए नियोजित (NACT)",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Surgery Planned",
+          "field_name_hindi": "सर्जरी की योजना",
+          "options": ["BCS (बीसीएस)", "Mastectomy (मैस्टेक्टॉमी)"]
+        }
+      ]
+    },
+    {
+      "page_no": "27",
+      "main_heading": "Next Steps If Planned For NACT BCS",
+      "main_heading_hindi": "NACT BCS के लिए योजना बनाए जाने पर अगले कदम",
+      "page_type": "next_steps",
+      "fields": [
+        {
+          "field_name": "Clip Placed In Breast Lump",
+          "field_name_hindi": "स्तन की गांठ में क्लिप डाली गई है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "Clip Placed In Axillary Node",
+          "field_name_hindi": "एक्सिलरी नोड में क्लिप लगाई गई",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "28",
+      "main_heading": "Appointment Date For Clip Placement",
+      "main_heading_hindi": "क्लिप लगाने की तारीख",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "Got A Date For Clip Placement",
+          "section_name_hindi": "क्लिप लगाने के लिए तारीख",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Got A Redate For Clip Placement",
+          "section_name_hindi": "क्लिप लगाने की नई तारीख",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "29",
+      "main_heading": "Next Steps",
+      "main_heading_hindi": "अगला चरण",
+      "page_type": "next_steps",
+      "fields": [
+        {
+          "field_name": "Mammogram (Post clipping) Reviewed By Surgeon",
+          "field_name_hindi": "सर्जन द्वारा मैमोग्राम (क्लिपिंग के बाद) की समीक्षा",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "30",
+      "main_heading": "A Query",
+      "main_heading_hindi": "पूछताछ",
+      "page_type": "query",
+      "fields": [
+        {
+          "field_name": "Your First Chemotherapy Cycle Started But Clips Has Not Been Placed In Your Breast/Axilla Yet",
+          "field_name_hindi": "आपका पहला कीमोथेरेपी साइकिल शुरू हो गया है लेकिन क्लिप्स अभी तक आपके ब्रेस्ट/एक्सिला में नहीं डाली गई है",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "31",
+      "main_heading": "Your NACT (Chemotherapy/Systemic Therapy) Start Date",
+      "main_heading_hindi": "आपकी NACT (कीमोथेरेपी/सिस्टमिक थेरेपी) शुरू होने की तारीख",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "Chemotherapy/Systemic Therapy Cycle Start Date",
+          "section_name_hindi": "कीमोथेरेपी/सिस्टमिक थेरेपी चक्र प्रारंभ तिथि",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "32",
+      "main_heading": "How Are You Going Through Your Chemotherapy?",
+      "main_heading_hindi": "आपकी कीमोथेरेपी कैसी चल रही है?",
+      "page_type": "chemotherapy_status",
+      "fields": [
+        {
+          "field_name": "Your Tumor Is Increasing In Size Besides Chemotherapy",
+          "field_name_hindi": "कीमोथेरेपी के बावजूद आपके ट्यूमर (गांठ) का आकार बढ़ रहा है।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        },
+        {
+          "field_name": "You Are Unable To Go Through Chemotherapy As Planned By Doctor",
+          "field_name_hindi": "आप डॉक्टर द्वारा योजना बनाई गई कीमोथेरेपी कराने में असमर्थ हैं।",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "33",
+      "main_heading": "Your NACT Completed (Chemotherapy/Systemic)",
+      "main_heading_hindi": "आपका NACT (कीमोथेरेपी/सिस्टेमिक) पूरा हो गया है।",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "Last Chemotherapy/Systemic Therapy Cycle Date",
+          "section_name_hindi": "पिछली कीमोथेरेपी/सिस्टमिक थेरेपी साइकिल की तारीख",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "34",
+      "main_heading": "Surgery Admission Date Provided",
+      "main_heading_hindi": "सर्जरी के लिए भर्ती होने की तारीख दे दी गई है",
+      "page_type": "schedule",
+      "sections": [
+        {
+          "section_name": "Got A Date Of Admission For Surgery",
+          "section_name_hindi": "सर्जरी के लिए एडमिशन की तारीख",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "section_name": "Got A Redate Of Admission For Surgery",
+          "section_name_hindi": "सर्जरी के लिए एडमिशन की नई तारीख",
+          "fields": [
+            {
+              "field_name": "Date",
+              "field_name_hindi": "दिनांक",
+              "format": "DD/MM/YY",
+              "sub_fields": {
+                "DD": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"],
+                "MM": ["01","02","03","04","05","06","07","08","09","10","11","12"],
+                "YY": ["2026","2027","2028"]
+              }
+            },
+            {
+              "field_name": "Status (Select ONE)",
+              "field_name_hindi": "स्थिति (एक चुनें)",
+              "options": ["Scheduled सारणी", "Completed संपन्न", "Missed चूक गया", "Cancelled रद्द"]
+            }
+          ]
+        },
+        {
+          "field_name": "Next Appointment Required",
+          "field_name_hindi": "अगला अपॉइंटमेंट चाहिए?",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ]
+    },
+    {
+      "page_no": "35",
+      "main_heading": "End of CANTrac-Breast Tracker",
+      "main_heading_hindi": "कैंट्रैक-ब्रेस्ट ट्रैकर का अंत",
+      "page_type": "end_tracker",
+      "note": "If you want to go for Surgery then proceed to the next page"
+    },
+    {
+      "page_no": "36",
+      "main_heading": "Start CANTrac-Breast Surgery Tracker",
+      "main_heading_hindi": "कैंट्रैक-ब्रेस्ट ब्रेस्ट सर्जरी शुरू करें",
+      "page_type": "start_new_tracker",
+      "fields": [
+        {
+          "field_name": "Start CANTrac-Breast Surgery Tracker",
+          "field_name_hindi": "कैंट्रैक-ब्रेस्ट ब्रेस्ट सर्जरी शुरू करें",
+          "options": ["Yes(हाँ)", "No(नहीं)"]
+        }
+      ],
+      "additional_info": "BRECO = BReast Cancer Tracker for New Patients"
+    }
+  ]
+}
